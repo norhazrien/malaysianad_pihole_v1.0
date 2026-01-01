@@ -1,0 +1,65 @@
+0.0.0.0 pagead2.googlesyndication.com
+0.0.0.0 securepubads.g.doubleclick.net
+0.0.0.0 adservice.google.com
+0.0.0.0 stats.g.doubleclick.net
+0.0.0.0 www.google-analytics.com
+0.0.0.0 analytics.google.com
+
+0.0.0.0 connect.facebook.net
+0.0.0.0 pixel.facebook.com
+0.0.0.0 events.facebook.com
+
+0.0.0.0 analytics.tiktok.com
+0.0.0.0 log.tiktokv.com
+0.0.0.0 ads.tiktok.com
+
+0.0.0.0 ads.yahoo.com
+0.0.0.0 analytics.yahoo.com
+
+0.0.0.0 ads.twitter.com
+0.0.0.0 analytics.twitter.com
+
+0.0.0.0 ads.pubmatic.com
+0.0.0.0 ads.openx.net
+0.0.0.0 ads.mopub.com
+0.0.0.0 ads.rubiconproject.com
+0.0.0.0 ads.criteo.com
+0.0.0.0 ads.teads.tv
+0.0.0.0 ads.revcontent.com
+0.0.0.0 ads.adnxs.com
+
+0.0.0.0 ads.taboola.com
+0.0.0.0 cdn.taboola.com
+0.0.0.0 ads.outbrain.com
+0.0.0.0 widgets.outbrain.com
+
+0.0.0.0 ads.scorecardresearch.com
+0.0.0.0 b.scorecardresearch.com
+
+0.0.0.0 ads.catcha.com
+0.0.0.0 tracker.catcha.com
+0.0.0.0 analytics.catcha.com
+
+0.0.0.0 ads.nst.com.my
+0.0.0.0 metrics.nst.com.my
+0.0.0.0 analytics.mediaworks.com.my
+
+0.0.0.0 ads.astro.com.my
+0.0.0.0 analytics.astro.com.my
+
+0.0.0.0 ads.tm.com.my
+0.0.0.0 analytics.tm.com.my
+0.0.0.0 metrics.tm.com.my
+
+0.0.0.0 ads.maxis.com.my
+0.0.0.0 analytics.maxis.com.my
+
+0.0.0.0 ads.celcomdigi.com.my
+0.0.0.0 analytics.celcomdigi.com.my
+
+0.0.0.0 ads.u.com.my
+0.0.0.0 analytics.u.com.my
+
+0.0.0.0 tracking.cloudflareinsights.com
+0.0.0.0 cdn.segment.com
+0.0.0.0 api.segment.io
